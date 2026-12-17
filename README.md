@@ -17,7 +17,7 @@ Diagram model interfaces for the **Pure** ecosystem — immutable, composable ab
 |-----------|-----------|-------------|
 | `IDiagram` | `Pure.Diagram.Model.Abstractions` | Root diagram model — title, description, type, and series |
 | `IDiagramType` | `Pure.Diagram.Model.Abstractions` | Named category of diagram (e.g. flow, sequence, class) |
-| `IDiagramSeries` | `Pure.Diagram.Model.Abstractions` | A single data series — label and source binding |
+| `IDiagramSeries` | `Pure.Diagram.Model.Abstractions` | A single data series — label, source binding, and color (hex `#RRGGBB` string) |
 
 ## Design Principles
 
